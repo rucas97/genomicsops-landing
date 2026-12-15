@@ -21,3 +21,4 @@ jobs:
           name: genomicsops-screenshots
           path: genomicsops-screenshots.zip
           retention-days: 1
+# Re-triggered to refresh the temporary screenshot archive.
