@@ -29,13 +29,6 @@ export type Translation = {
   };
   stats: { acmg: string; cnv: string; mane: string; offline: string };
   publication: { label: string; title: string; description: string; validation: string; linkLabel: string };
-  publication: {
-    label: "Peer-reviewed publication",
-    title: "GenomicsOps is published in Array (Elsevier).",
-    description: "An independently developed, offline-first Windows application for ACMG/AMP variant classification, featuring strength-aware evidence combining, ClinGen VCEP routing, local genomic reference data, and SHA-256 hash-chained audit trails.",
-    validation: "Agreement between the combining engine and ClinGen Evidence Repository curator classifications, using curator-supplied criteria. This evaluates classification-combining agreement, not end-to-end diagnostic accuracy.",
-    linkLabel: "Read the open-access article",
-  },
   features: {
     label: string;
     title: string;
@@ -95,11 +88,11 @@ const en: Translation = {
     offline: "Network calls required for core annotation",
   },
   publication: {
-    label: "مقاله داوری‌شده",
-    title: "مقاله GenomicsOps در مجله Array (Elsevier) منتشر شد.",
-    description: "نرم‌افزار دسکتاپ ویندوزی با رویکرد آفلاین که به‌صورت مستقل توسعه یافته است؛ شامل طبقه‌بندی واریانت بر اساس ACMG/AMP، ترکیب شواهد با درنظرگرفتن قدرت معیارها، مسیردهی اختصاصی ClinGen VCEP، داده‌های مرجع ژنومی محلی و زنجیره حسابرسی مبتنی بر SHA-256.",
-    validation: "میزان توافق موتور ترکیب شواهد با طبقه‌بندی‌های کارشناسان ClinGen Evidence Repository، با استفاده از معیارهای ارائه‌شده توسط کارشناسان. این شاخص توافق در ترکیب طبقه‌بندی را می‌سنجد، نه دقت تشخیصی سرتاسری.",
-    linkLabel: "مطالعه مقاله دسترسی آزاد",
+    label: "Peer-reviewed publication",
+    title: "GenomicsOps is published in Array (Elsevier).",
+    description: "An independently developed, offline-first Windows application for ACMG/AMP variant classification, featuring strength-aware evidence combining, ClinGen VCEP routing, local genomic reference data, and SHA-256 hash-chained audit trails.",
+    validation: "Agreement between the combining engine and ClinGen Evidence Repository curator classifications, using curator-supplied criteria. This evaluates classification-combining agreement, not end-to-end diagnostic accuracy.",
+    linkLabel: "Read the open-access article",
   },
   features: {
     label: "Capabilities",
@@ -196,11 +189,11 @@ const fa: Translation = {
     offline: "عدم نیاز به اتصال شبکه برای حاشیه‌نویسی‌های اصلی",
   },
   publication: {
-    label: "منشور بحث علمي محكّم",
-    title: "نُشر بحث GenomicsOps في مجلة Array التابعة لـ Elsevier.",
-    description: "تطبيق مستقل التطوير لسطح مكتب Windows يعمل وفق نهج عدم الاتصال أولاً، ويقدم تصنيف المتغيرات وفق ACMG/AMP، ودمج الأدلة مع مراعاة قوتها، وتوجيه ClinGen VCEP، وبيانات مرجعية جينومية محلية، وسجل تدقيق متسلسل محمي ببصمات SHA-256.",
-    validation: "نسبة التوافق بين محرك دمج التصنيفات وتصنيفات خبراء ClinGen Evidence Repository، باستخدام المعايير التي قدمها الخبراء. يقيس هذا المؤشر توافق عملية دمج التصنيفات، وليس الدقة التشخيصية الشاملة.",
-    linkLabel: "اقرأ المقالة المتاحة بنظام الوصول المفتوح",
+    label: "مقاله داوری‌شده",
+    title: "مقاله GenomicsOps در مجله Array (Elsevier) منتشر شد.",
+    description: "نرم‌افزار دسکتاپ ویندوزی با رویکرد آفلاین که به‌صورت مستقل توسعه یافته است؛ شامل طبقه‌بندی واریانت بر اساس ACMG/AMP، ترکیب شواهد با درنظرگرفتن قدرت معیارها، مسیردهی اختصاصی ClinGen VCEP، داده‌های مرجع ژنومی محلی و زنجیره حسابرسی مبتنی بر SHA-256.",
+    validation: "میزان توافق موتور ترکیب شواهد با طبقه‌بندی‌های کارشناسان ClinGen Evidence Repository، با استفاده از معیارهای ارائه‌شده توسط کارشناسان. این شاخص توافق در ترکیب طبقه‌بندی را می‌سنجد، نه دقت تشخیصی سرتاسری.",
+    linkLabel: "مطالعه مقاله دسترسی آزاد",
   },
   features: {
     label: "قابلیت‌ها",
@@ -297,11 +290,11 @@ const ar: Translation = {
     offline: "لا توجد حاجة لاتصال الشبكة لإجراء التعليقات التوضيحية الأساسية",
   },
   publication: {
-    label: "同行评审论文",
-    title: "GenomicsOps 已发表于 Array（Elsevier）。",
-    description: "一款独立开发、离线优先的 Windows 桌面应用程序，支持 ACMG/AMP 变异分类、考虑证据强度的组合判定、ClinGen VCEP 路由、本地基因组参考数据，以及基于 SHA-256 哈希链的审计记录。",
-    validation: "组合引擎与 ClinGen Evidence Repository 专家分类结果的一致性，评估使用专家提供的判定标准。该指标衡量分类组合一致性，并非端到端诊断准确率。",
-    linkLabel: "阅读开放获取论文",
+    label: "منشور بحث علمي محكّم",
+    title: "نُشر بحث GenomicsOps في مجلة Array التابعة لـ Elsevier.",
+    description: "تطبيق مستقل التطوير لسطح مكتب Windows يعمل وفق نهج عدم الاتصال أولاً، ويقدم تصنيف المتغيرات وفق ACMG/AMP، ودمج الأدلة مع مراعاة قوتها، وتوجيه ClinGen VCEP، وبيانات مرجعية جينومية محلية، وسجل تدقيق متسلسل محمي ببصمات SHA-256.",
+    validation: "نسبة التوافق بين محرك دمج التصنيفات وتصنيفات خبراء ClinGen Evidence Repository، باستخدام المعايير التي قدمها الخبراء. يقيس هذا المؤشر توافق عملية دمج التصنيفات، وليس الدقة التشخيصية الشاملة.",
+    linkLabel: "اقرأ المقالة المتاحة بنظام الوصول المفتوح",
   },
   features: {
     label: "القدرات",
@@ -396,6 +389,13 @@ const zh: Translation = {
     cnv: "基于 23 个 ClinGen 事件语料库的 CNV 打分机制",
     mane: "离线打包集成 MANE Select 转录本",
     offline: "核心注释运行无需任何网络调用",
+  },
+  publication: {
+    label: "同行评审论文",
+    title: "GenomicsOps 已发表于 Array（Elsevier）。",
+    description: "一款独立开发、离线优先的 Windows 桌面应用程序，支持 ACMG/AMP 变异分类、考虑证据强度的组合判定、ClinGen VCEP 路由、本地基因组参考数据，以及基于 SHA-256 哈希链的审计记录。",
+    validation: "组合引擎与 ClinGen Evidence Repository 专家分类结果的一致性，评估使用专家提供的判定标准。该指标衡量分类组合一致性，并非端到端诊断准确率。",
+    linkLabel: "阅读开放获取论文",
   },
   features: {
     label: "核心功能",
