@@ -3,7 +3,6 @@
 import Image from "next/image";
 import Reveal from "@/components/Reveal";
 import StatCounter from "@/components/StatCounter";
-import LanguageSwitcher from "@/components/LanguageSwitcher";
 import { useLanguage } from "@/i18n/LanguageContext";
 
 const DOWNLOAD_URL =
@@ -43,7 +42,7 @@ export default function Landing() {
           {/* ===== MOBILE LAYOUT: switcher | logo | download ===== */}
           <div className="flex md:hidden items-center justify-between w-full">
             <div className="flex-1 flex justify-start">
-              <LanguageSwitcher />
+
             </div>
             <a href="#top" className="flex items-center justify-center">
               <Image
@@ -91,7 +90,7 @@ export default function Landing() {
             </div>
 
             <div className="flex items-center gap-3 shrink-0">
-              <LanguageSwitcher />
+
               <a
                 href={DOWNLOAD_URL}
                 className="lift px-4 py-2 rounded-md bg-emerald-500 text-slate-950 text-sm font-medium hover:bg-emerald-400 transition whitespace-nowrap"
