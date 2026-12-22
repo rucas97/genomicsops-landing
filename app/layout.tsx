@@ -5,7 +5,7 @@ import { LanguageProvider } from "@/i18n/LanguageContext";
 export const metadata: Metadata = {
   title: "GenomicsOps — Variant interpretation you can audit",
   description:
-    "A Windows desktop workbench for variant interpretation. Runs offline with local ClinVar, gnomAD, and MANE. Transparent ACMG classification validated at 95.8% on 12,644 curated variants.",
+    "GenomicsOps is a peer-reviewed, open-access publication in Array (Elsevier): an offline-first Windows workbench for ACMG/AMP variant interpretation. Its combining engine showed 95.8% agreement with ClinGen curator classifications across 12,644 variants using curator-supplied criteria.",
   icons: {
     icon: "/brand/favicon-32.png",
   },
