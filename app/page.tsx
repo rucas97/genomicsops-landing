@@ -193,6 +193,43 @@ export default function Landing() {
         </div>
       </section>
 
+      {/* ============ PEER-REVIEWED PUBLICATION ============ */}
+      <section id="publication" className="border-y border-slate-900 bg-slate-950">
+        <div className="max-w-6xl mx-auto px-6 py-20">
+          <Reveal className="max-w-3xl">
+            <div className="text-xs uppercase tracking-widest text-emerald-400 mb-3">
+              {t.publication.label}
+            </div>
+            <h2 className="text-3xl md:text-4xl font-semibold tracking-tight mb-5">
+              {t.publication.title}
+            </h2>
+            <p className="text-slate-400 leading-relaxed mb-6">
+              {t.publication.description}
+            </p>
+            <div className="rounded-lg border border-slate-800 bg-slate-900/50 p-5 mb-6">
+              <div className="text-2xl md:text-3xl font-semibold text-emerald-400 tabular-nums mb-2">
+                95.8% <span className="text-base font-normal text-slate-400">· 12,644 variants</span>
+              </div>
+              <p className="text-sm text-slate-400 leading-relaxed">
+                {t.publication.validation}
+              </p>
+            </div>
+            <a
+              href="https://doi.org/10.1016/j.array.2026.101706"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="lift inline-flex items-center gap-2 px-5 py-3 rounded-md bg-emerald-500 text-slate-950 font-medium hover:bg-emerald-400 transition"
+            >
+              {t.publication.linkLabel}
+              <span aria-hidden="true">↗</span>
+            </a>
+            <p className="text-xs text-slate-500 mt-4">
+              DOI: 10.1016/j.array.2026.101706
+            </p>
+          </Reveal>
+        </div>
+      </section>
+
       {/* ============ FEATURES ============ */}
       <section id="features" className="max-w-6xl mx-auto px-6 py-24">
         <Reveal className="mb-16 max-w-2xl">
