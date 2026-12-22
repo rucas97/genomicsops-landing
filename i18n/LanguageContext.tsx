@@ -1,12 +1,7 @@
 "use client";
 
-import { createContext, useContext, useEffect, useState } from "react";
-import {
-  LOCALES,
-  TRANSLATIONS,
-  type Locale,
-  type Translation,
-} from "./translations";
+import { createContext, useContext, useEffect } from "react";
+import { TRANSLATIONS, type Locale, type Translation } from "./translations";
 
 type Ctx = {
   locale: Locale;
@@ -16,46 +11,18 @@ type Ctx = {
 };
 
 const LanguageContext = createContext<Ctx | null>(null);
-const STORAGE_KEY = "genomicsops-locale";
 
 export function LanguageProvider({ children }: { children: React.ReactNode }) {
-  const [locale, setLocaleState] = useState<Locale>("en");
-  const [mounted, setMounted] = useState(false);
-
   useEffect(() => {
-    setMounted(true);
-    try {
-      const stored = window.localStorage.getItem(STORAGE_KEY) as Locale | null;
-      if (stored && TRANSLATIONS[stored]) {
-        setLocaleState(stored);
-      }
-    } catch {
-      // ignore
-    }
+    document.documentElement.dir = "ltr";
+    document.documentElement.lang = "en";
   }, []);
 
-  useEffect(() => {
-    if (!mounted) return;
-    const meta = LOCALES.find((l) => l.code === locale);
-    document.documentElement.dir = meta?.dir ?? "ltr";
-    document.documentElement.lang = locale;
-  }, [locale, mounted]);
-
-  const setLocale = (l: Locale) => {
-    setLocaleState(l);
-    try {
-      window.localStorage.setItem(STORAGE_KEY, l);
-    } catch {
-      // ignore
-    }
-  };
-
-  const meta = LOCALES.find((l) => l.code === locale);
   const value: Ctx = {
-    locale,
-    setLocale,
-    t: TRANSLATIONS[locale],
-    dir: meta?.dir ?? "ltr",
+    locale: "en",
+    setLocale: () => undefined,
+    t: TRANSLATIONS.en,
+    dir: "ltr",
   };
 
   return (
